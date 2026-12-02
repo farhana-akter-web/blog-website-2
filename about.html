@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Lumina Editorial</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top blog-navbar py-2">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold" href="index.html">
+        <span class="brand-mark">L</span>
+        <span>Lumina<span class="text-primary">.</span></span>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <button type="button" class="icon-action-btn position-relative" data-bs-toggle="modal" data-bs-target="#bookmarksModal" title="Saved Reading List">
+          <i class="bi bi-bookmark"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary d-none" data-bookmark-count style="font-size:0.65rem;">0</span>
+        </button>
+
+        <button type="button" class="icon-action-btn" data-theme-toggle title="Toggle dark/light theme">
+          <i class="bi bi-moon-stars-fill" data-theme-icon></i>
+        </button>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-2" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-1 mt-2 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#articlesFeedSection">Articles</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- About Hero -->
+  <header class="hero-section py-5">
+    <div class="container py-lg-3">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="category-badge mb-3">Our Mission</span>
+          <h1 class="display-5 fw-bold lh-sm mb-3">Clear thinking for people who build on the web.</h1>
+          <p class="lead text-body-secondary mb-4">
+            Lumina Editorial is an independent publication founded by engineers, designers, and writers who believe technical writing should be practical, visual, and respectful of your time.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="index.html" class="btn btn-accent rounded-pill px-4">Explore Articles</a>
+            <a href="contact.html" class="btn btn-outline-secondary rounded-pill px-4">Pitch a Story</a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="surface-card p-4 text-center">
+                <div class="display-6 fw-bold text-primary">18K+</div>
+                <div class="small text-body-secondary mt-1">Weekly Readers</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="surface-card p-4 text-center">
+                <div class="display-6 fw-bold text-primary">140+</div>
+                <div class="small text-body-secondary mt-1">In-Depth Guides</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="surface-card p-4 text-center">
+                <div class="display-6 fw-bold text-primary">100%</div>
+                <div class="small text-body-secondary mt-1">Ad-Free Reading</div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="surface-card p-4 text-center">
+                <div class="display-6 fw-bold text-primary">5</div>
+                <div class="small text-body-secondary mt-1">Core Topics</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Editorial Team -->
+  <main class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="h3 fw-bold mb-2">Meet the Editorial Team</h2>
+        <p class="text-body-secondary">Writers and practitioners crafting every guide from real-world experience.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="surface-card p-4 h-100 text-center">
+            <span class="avatar-circle mx-auto mb-3" style="width:64px;height:64px;font-size:1.2rem;background:#4f46e5;">AR</span>
+            <h3 class="h5 fw-bold mb-1">Arafat Rahman</h3>
+            <div class="small text-primary fw-semibold mb-2">Principal Product Architect</div>
+            <p class="small text-body-secondary mb-0">Focuses on AI-native interfaces, clean state management, and web architecture.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="surface-card p-4 h-100 text-center">
+            <span class="avatar-circle mx-auto mb-3" style="width:64px;height:64px;font-size:1.2rem;background:#0ea5e9;">NK</span>
+            <h3 class="h5 fw-bold mb-1">Nadia Karim</h3>
+            <div class="small text-primary fw-semibold mb-2">Design Systems Lead</div>
+            <p class="small text-body-secondary mb-0">Writes about CSS architecture, accessible typography, and dark-mode aesthetics.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="surface-card p-4 h-100 text-center">
+            <span class="avatar-circle mx-auto mb-3" style="width:64px;height:64px;font-size:1.2rem;background:#10b981;">TH</span>
+            <h3 class="h5 fw-bold mb-1">Tanvir Hasan</h3>
+            <div class="small text-primary fw-semibold mb-2">Senior Frontend Engineer</div>
+            <p class="small text-body-secondary mb-0">Explores Vanilla JavaScript patterns, Core Web Vitals, and resilient browser apps.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="surface-card p-4 h-100 text-center">
+            <span class="avatar-circle mx-auto mb-3" style="width:64px;height:64px;font-size:1.2rem;background:#f59e0b;">SC</span>
+            <h3 class="h5 fw-bold mb-1">Samira Chowdhury</h3>
+            <div class="small text-primary fw-semibold mb-2">Editorial Director</div>
+            <p class="small text-body-secondary mb-0">Curates essays on deep work, technical writing, and sustainable creative careers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="blog-footer py-4">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center small text-body-secondary">
+      <span>&copy; 2026 Lumina Editorial.</span>
+      <div class="d-flex gap-3">
+        <a href="index.html" class="text-decoration-none text-body-secondary">Home</a>
+        <a href="about.html" class="text-decoration-none text-body-secondary">About</a>
+        <a href="contact.html" class="text-decoration-none text-body-secondary">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Saved Bookmarks Modal -->
+  <div class="modal fade" id="bookmarksModal" tabindex="-1" aria-labelledby="bookmarksModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow-lg">
+        <div class="modal-header border-bottom">
+          <h5 class="modal-title fw-bold" id="bookmarksModalLabel">
+            <i class="bi bi-bookmark-heart text-primary me-2"></i>Saved Reading List
+          </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="savedBookmarksList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/posts-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
